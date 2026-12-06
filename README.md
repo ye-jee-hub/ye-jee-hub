@@ -15,7 +15,7 @@
 | **LLM 텍스트 복원 성능 평가 벤치마크**<br>[MLAI-Yonsei/Text-Manipulation](https://github.com/MLAI-Yonsei/Text-Manipulation) | 변형된 텍스트(줄임말·글자 회전 등)를 LLM이 얼마나 복원하는지 평가. 한국어 데이터 구축, 4개 모델(GPT-4o · Claude 3.5 Sonnet · Gemini 1.5 Flash · Qwen1.5-7B) 호출 파이프라인, 정확도 · 편집 거리 · 의미 유사도 채점 코드, 초성·중성·종성 단위 오류 분석 | EACL 2027 Findings 채택 |
 | **외국인을 위한 한식 이미지 인식 및 레시피 제공 서비스**<br>[kfood-detection-recipe](https://github.com/ye-jee-hub/kfood-detection-recipe) · [팀 저장소](https://github.com/FnFood/Food_classification) | YOLOv8 객체 탐지. 예측 결과와 라벨을 비교해 라벨 오류를 찾고 Roboflow로 재라벨링(150 → 106종), Flask 서버로 인식 결과와 국문·영문 레시피 연결 | mAP50 0.72 → 0.939 |
 | **소셜 미디어 텍스트 우울 경향 분석**<br>[depression-text-analysis](https://github.com/ye-jee-hub/depression-text-analysis) | 정상 · 우울 · 자살 위험 3분류. 데이터셋 구성, EDA(감정별 핵심 단어 · 주제 분석), 직접 만든 테스트 문장 32개로 모델 약점 검증 | 팀 BERT 모델 정확도 98% |
-| **사용자 맞춤형 여행지 추천**<br>[travel-recommendation](https://github.com/ye-jee-hub/travel-recommendation) | 국내 여행 데이터 전처리 · EDA, 콘텐츠 기반 필터링 모델(지역 편중 완화 샘플링, 인기도 보정, 여행 스타일 TF-IDF) | — |
+| **사용자 맞춤형 여행지 추천**<br>[travel-recommendation](https://github.com/ye-jee-hub/travel-recommendation) | 국내 여행 데이터 전처리 · EDA, 콘텐츠 기반 필터링 모델(여행 스타일 TF-IDF, 지역 편중 완화 샘플링) | — |
 
 <br>
 
